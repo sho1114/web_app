@@ -1,0 +1,49 @@
+# Python 
+
+__pycache__/ 
+
+*.py[cod] 
+
+*.so 
+
+ 
+
+# Virtual environments 
+
+venv/ 
+
+env/ 
+
+Scripts/ 
+
+pyenv.cfg 
+
+ 
+
+# Django 
+
+db.sqlite3 
+
+*.log 
+
+media/ 
+
+staticfiles/ 
+
+*.pot 
+
+ 
+
+# VSCode 
+
+.vscode/ 
+
+ 
+
+# OS 
+
+.DS_Store 
+
+Thumbs.db 
+#仮想環境ファイル
+.Scripts
